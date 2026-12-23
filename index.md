@@ -1,3 +1,6 @@
+---
+layout: home
+---
 <!-- Headings -->
 
 # Heading 1

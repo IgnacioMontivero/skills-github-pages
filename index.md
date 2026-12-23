@@ -24,9 +24,9 @@ __This text__ is bold
 
 <!-- Horizontal Rule -->
 
---- (dash)
+--- 
 
-___ (underscore)
+___ 
 
 
 <!-- Blockquote -->

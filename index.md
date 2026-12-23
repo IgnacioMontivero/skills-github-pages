@@ -76,9 +76,12 @@ return num1 + num2
 ```
 
 <!-- tables -->
-|name|Email|
-|Jose Ignacio Montivero| j.montivero@icloud.com|
-|Alicia Cuneo|ali_cuneo@yahoo.com.au|
+
+| Name | Email |
+| --- | --- |
+| Jose Ignacio Montivero | j.montivero@icloud.com |
+| Alicia Cuneo | ali_cuneo@yahoo.com.au |
+
 
 
 <!-- Task Lists -->

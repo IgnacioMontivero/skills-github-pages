@@ -21,7 +21,67 @@ __This text__ is bold
 
 <!-- Horizontal Rule -->
 
----
+--- (dash)
 
----
+___ (underscore)
 
+
+<!-- Blockquote -->
+> This is a quote
+
+<!-- Links -->
+[Treversy Media](https://www.traversymedia.com)
+<!-- this one has a title when you hover over it -->
+[Treversy Media](https://www.traversymedia.com "traversy media")
+
+<!-- UL -->
+* Item 1 
+* Item 2
+* Item 3
+    * Nested Item 1
+    * Nester Item 2
+    
+<!-- OL -->
+1. Item 1
+2. Item 2
+3. Item 3
+
+
+<!-- Inline Code Block -->
+ `<p>This is a paragraph</>`
+ 
+ 
+ <!-- Images -->
+ ![Markdown Logo](https://markdown-here.com/img/icon256.png)
+ 
+ 
+ <!-- Gitgub Markdown -->
+ 
+ <!-- Code Blocks -->
+ ```bash
+ npm install
+ 
+ npm start
+```
+
+```javascript
+function add(num1, num2) {
+return num1 + num2;
+}
+```
+
+```python
+def add(num1, num2):
+return num1 + num2
+```
+
+<!-- tables -->
+|name|Email|
+|Jose Ignacio Montivero| j.montivero@icloud.com|
+|Alicia Cuneo|ali_cuneo@yahoo.com.au|
+
+
+<!-- Task Lists -->
+*[x] Task 1
+*[x] Task 2
+*[ ] Task 3

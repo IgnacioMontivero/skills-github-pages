@@ -1,5 +1,5 @@
 ---
-title: "I'm a fat chud"
-date: 2026-12-25
+title: "I'm a fat Chud"
+date: 2026-12-23
 ---
 
